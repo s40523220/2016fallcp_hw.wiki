@@ -20,8 +20,13 @@
 **w8:**初次期中評分
 
 **w10:**leo editor是Python寫來用程式方法更改和編輯在近端的資料,且是以樹狀架構整理使其有從屬關係,令工程師好整理的一種程式
+@edit與@button用法
+ctrl+b用法
+try:except:用法
 
-網誌=Web blog=Weblog(WWW->browser)
+網誌
+Web blog=Weblog(WWW->browser)
+
 
 
 
