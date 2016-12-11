@@ -27,11 +27,11 @@ try:except:用法
 網誌
 Web blog=Weblog(WWW->browser)
 
-**W11**
+**w11**
 
-**W12**
+**w12**
 
-**W13**
+**w13**
 
 
 
